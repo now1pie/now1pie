@@ -5,7 +5,6 @@
 ---
 
 #### `$ whoami`
-- **Fields** : 👍
 - **Links** : 🔗 [Project](https://imverycute.xyz) | 🔗 [Contact](https://t.me/nowipie)
 
 #### `$ stack`
